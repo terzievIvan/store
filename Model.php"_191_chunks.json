@@ -1,0 +1,1 @@
+"[{\"AllowMultiple\":false,\"EndLine\":144,\"ReplacementContent\":\"    // Orders\\n    public function createOrder($user_id, $total_price, $cartItems, $address, $payment_method) {\\n        $this->connection->begin_transaction();\\n        try {\\n            $stmt =\n<truncated 745 bytes>"

@@ -1,0 +1,9 @@
+node_modules/
+vendor/
+.DS_Store
+automoto_backup/
+scratch/
+*.py
+source_code.txt
+*.chunks.json
+*".php

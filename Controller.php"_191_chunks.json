@@ -1,0 +1,1 @@
+"[{\"AllowMultiple\":false,\"EndLine\":240,\"ReplacementContent\":\"    private function actionCheckout() {\\n        if (empty($_SESSION['cart'])) {\\n            header(\\\"Location: index.php?action=cart\\\");\\n            return;\\n        }\\n\\n        if ($_SERVER['\n<truncated 1438 bytes>"

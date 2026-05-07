@@ -1,0 +1,2 @@
+"        if ($_SERVER['REQUEST_METHOD'] === 'POST') {\n            $login = $_POST['login'];\n            $pass = $_POST['password'];\n            $pass_confirm = $_POST['password_confirm'] ?? '';\n\n            if ($pass !== $pass_confirm) {\n            
+<truncated 435 bytes>
